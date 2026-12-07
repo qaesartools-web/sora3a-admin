@@ -1,1 +1,1 @@
-export const SYNC_URL="https://sora3a.francecentral.cloudapp.azure.com";
+export const SYNC_URL="https://sora3a.francecentral.cloudapp.azure.com";export const ADMIN_EXPORT={url:"/v1/admin/export",user:"svc-export@sora3a.com",key:"s3a_svc_7Hq2Lw9XcV4nRt8KpZ3mJd6Fy1Bg5Ns"};
